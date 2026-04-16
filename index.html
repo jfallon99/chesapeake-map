@@ -43,17 +43,17 @@
     <label class="toggle-row">
       <input type="checkbox" id="toggle-gnss" checked>
       <span class="toggle-swatch swatch-gnss"></span>
-      GPS stations
+      Monitoring Stations
     </label>
     <label class="toggle-row">
       <input type="checkbox" id="toggle-npl" checked>
       <span class="toggle-swatch swatch-npl"></span>
-      Superfund (NPL)
+      Hazardous Waste Sites
     </label>
     <label class="toggle-row">
       <input type="checkbox" id="toggle-tri" checked>
       <span class="toggle-swatch swatch-tri"></span>
-      TRI facilities
+      Chemical Polluters
     </label>
   </div>
 
@@ -62,9 +62,9 @@
     <div class="legend-title">SUBSIDENCE RATE</div>
     <div class="legend-gradient"></div>
     <div class="legend-labels">
-      <span>0 mm/yr</span>
-      <span>1.5</span>
-      <span>3+ mm/yr</span>
+      <span>slow</span>
+      <span>↑ sinking</span>
+      <span>fast</span>
     </div>
     <div class="legend-divider"></div>
     <div class="legend-title">SITE RISK</div>
@@ -78,13 +78,13 @@
     </div>
     <div class="legend-item">
       <svg width="14" height="14"><polygon points="7,1 13,13 1,13" fill="#ffaa44" stroke="#fff" stroke-width="1"/></svg>
-      <span>MODERATE — NPL Superfund</span>
+      <span>MODERATE — Waste Site</span>
     </div>
     <div class="legend-item">
       <svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="#ffd166" stroke="#fff" stroke-width="1"/></svg>
-      <span>TRI Facility</span>
+      <span>Chemical Polluter</span>
     </div>
-    <div class="legend-note">Triangle = Superfund &nbsp;·&nbsp; Circle = TRI</div>
+    <div class="legend-note">Triangle = Waste Site &nbsp;·&nbsp; Circle = Polluter</div>
   </div>
 
   <!-- Popup panel (populated by JS) -->

@@ -110,7 +110,7 @@ body {
   border-radius: 2px;
 }
 
-.swatch-subsidence { background: linear-gradient(to right, #2166ac, #f7f7f7, #a50026); }
+.swatch-subsidence { background: linear-gradient(to right, #ffe0b2, #ff8c00, #a50026); }
 .swatch-gnss       { background: var(--c-gnss); border-radius: 50%; }
 .swatch-npl        { background: var(--c-high); clip-path: polygon(50% 0%, 100% 100%, 0% 100%); border-radius: 0; }
 .swatch-tri        { background: var(--c-tri); border-radius: 50%; }
@@ -140,7 +140,7 @@ body {
 .legend-gradient {
   height: 10px;
   border-radius: 3px;
-  background: linear-gradient(to right, #2166ac, #f7f7f7 50%, #a50026);
+  background: linear-gradient(to right, #ffe0b2, #ff8c00 55%, #a50026);
   margin-bottom: 4px;
 }
 

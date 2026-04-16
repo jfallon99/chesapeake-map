@@ -5,12 +5,12 @@
 
 // ── Map init ──────────────────────────────────────────────────────────────────
 const BAY_BOUNDS = L.latLngBounds(
-  L.latLng(36.4, -78.2),   // SW — south of Hampton Roads, west of ridge
-  L.latLng(40.2, -73.8)    // NE — north of DC, Delmarva coast
+  L.latLng(36.9, -77.8),   // SW — Hampton Roads / mouth of Bay
+  L.latLng(39.7, -74.9)    // NE — upper Bay / Delaware shore
 );
 
 const map = L.map('map', {
-  center: [38.4, -76.5],
+  center: [38.3, -76.4],
   zoom: 8,
   minZoom: 7,
   maxZoom: 14,
@@ -23,7 +23,7 @@ L.control.zoom({ position: 'bottomright' }).addTo(map);
 
 // ── Basemap ───────────────────────────────────────────────────────────────────
 L.tileLayer(
-  'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+  'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
   {
     attribution: '© <a href="https://carto.com/">CARTO</a> · © <a href="https://www.openstreetmap.org/">OpenStreetMap</a>',
     subdomains: 'abcd',
@@ -126,7 +126,7 @@ function openSitePanel(props) {
 
   const isNPL = props.type === 'NPL_Superfund';
 
-  typeEl.textContent = isNPL ? '▲  SUPERFUND (NPL)' : '●  TRI FACILITY';
+  typeEl.textContent = isNPL ? '▲  HAZARDOUS WASTE SITE' : '●  CHEMICAL POLLUTER';
   typeEl.style.color = isNPL ? RISK_COLOUR[props.risk_tier] || '#ff6b35' : '#ffd166';
   nameEl.textContent = props.name;
 
@@ -209,11 +209,19 @@ fetch('data/subsidence_kriged_wgs84.tif')
   .then(georaster => {
     const rasterLayer = new GeoRasterLayer({
       georaster,
-      opacity: 0.65,
+      opacity: 1.0,
       pixelValuesToColorFn: values => {
         const vlm = values[0];
         if (vlm === georaster.noDataValue || vlm == null) return null;
-        return subsidenceColour(vlm);
+        const rate = Math.max(0, -vlm);   // mm/yr sinking (positive)
+        if (rate < 0.5) return null;       // don't paint barely-sinking areas
+        // Stretch our actual data range (0.8–2.8 mm/yr) to full colour spectrum
+        const t = Math.min(Math.max((rate - 0.8) / 2.0, 0), 1.0);
+        const opacity = 0.18 + t * 0.52;  // 0.18 (light) → 0.70 (heavy)
+        const r = 255;
+        const g = Math.round(160 * (1 - t)); // 160 → 0 (orange → crimson)
+        const b = 0;
+        return `rgba(${r},${g},${b},${opacity})`;
       },
       resolution: 256
     });
@@ -230,6 +238,7 @@ fetch('data/subsidence_stations.geojson')
     data.features.forEach(f => {
       const p = f.properties;
       const [lng, lat] = f.geometry.coordinates;
+      if (lng < -78.0) return;  // exclude far-western / Appalachian stations
       const subsRate = p.subsidence_mm_yr ?? 0;
       const colour = subsidenceColour(-(subsRate));  // pass as negative VLM
       const radius = 3 + subsRate * 1.5;
@@ -288,6 +297,7 @@ fetch('data/tri_chesapeake.geojson')
     data.features.forEach(f => {
       const p = f.properties;
       const [lng, lat] = f.geometry.coordinates;
+      if (lng < -78.0) return;  // focus on coastal Bay watershed
       const colour = triColour(p.total_releases_lb);
       const radius = triMarkerSize(p.total_releases_lb);
 
