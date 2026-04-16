@@ -1,0 +1,3155 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4893,
+          37.65672
+        ]
+      },
+      "properties": {
+        "station_id": "095A",
+        "vlm_mm_yr": -1.03,
+        "subsidence_mm_yr": 1.03,
+        "uncertainty_mm_yr": 0.62,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6884,
+          37.60393
+        ]
+      },
+      "properties": {
+        "station_id": "10KT",
+        "vlm_mm_yr": -4.06,
+        "subsidence_mm_yr": 4.06,
+        "uncertainty_mm_yr": 0.83,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2149,
+          39.12631
+        ]
+      },
+      "properties": {
+        "station_id": "113G",
+        "vlm_mm_yr": -5.53,
+        "subsidence_mm_yr": 5.53,
+        "uncertainty_mm_yr": 1.12,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.1194,
+          38.44589
+        ]
+      },
+      "properties": {
+        "station_id": "2REF",
+        "vlm_mm_yr": -6.88,
+        "subsidence_mm_yr": 6.88,
+        "uncertainty_mm_yr": 0.73,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4644,
+          38.00042
+        ]
+      },
+      "properties": {
+        "station_id": "575N",
+        "vlm_mm_yr": -0.82,
+        "subsidence_mm_yr": 0.82,
+        "uncertainty_mm_yr": 1.46,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4827,
+          37.22095
+        ]
+      },
+      "properties": {
+        "station_id": "76CY",
+        "vlm_mm_yr": -1.3,
+        "subsidence_mm_yr": 1.3,
+        "uncertainty_mm_yr": 0.62,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5811,
+          39.26414
+        ]
+      },
+      "properties": {
+        "station_id": "84TB",
+        "vlm_mm_yr": -2.69,
+        "subsidence_mm_yr": 2.69,
+        "uncertainty_mm_yr": 1.05,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1193,
+          38.78233
+        ]
+      },
+      "properties": {
+        "station_id": "87N2",
+        "vlm_mm_yr": -0.07,
+        "subsidence_mm_yr": 0.07,
+        "uncertainty_mm_yr": 3.9,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4904,
+          39.03488
+        ]
+      },
+      "properties": {
+        "station_id": "ARNO",
+        "vlm_mm_yr": -0.72,
+        "subsidence_mm_yr": 0.72,
+        "uncertainty_mm_yr": 2.1,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3734,
+          38.20206
+        ]
+      },
+      "properties": {
+        "station_id": "ASWP",
+        "vlm_mm_yr": -1.48,
+        "subsidence_mm_yr": 1.48,
+        "uncertainty_mm_yr": 0.38,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7444,
+          39.4734
+        ]
+      },
+      "properties": {
+        "station_id": "ATIE",
+        "vlm_mm_yr": -0.93,
+        "subsidence_mm_yr": 0.93,
+        "uncertainty_mm_yr": 0.85,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7285,
+          37.10599
+        ]
+      },
+      "properties": {
+        "station_id": "BACN",
+        "vlm_mm_yr": -2.23,
+        "subsidence_mm_yr": 2.23,
+        "uncertainty_mm_yr": 1.39,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4731,
+          39.25932
+        ]
+      },
+      "properties": {
+        "station_id": "BOMB",
+        "vlm_mm_yr": -2.57,
+        "subsidence_mm_yr": 2.57,
+        "uncertainty_mm_yr": 1.43,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5587,
+          38.98176
+        ]
+      },
+      "properties": {
+        "station_id": "BROA",
+        "vlm_mm_yr": -2.2,
+        "subsidence_mm_yr": 2.2,
+        "uncertainty_mm_yr": 1.79,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3001,
+          36.85469
+        ]
+      },
+      "properties": {
+        "station_id": "BRMR",
+        "vlm_mm_yr": -2.96,
+        "subsidence_mm_yr": 2.96,
+        "uncertainty_mm_yr": 1.22,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9315,
+          37.83548
+        ]
+      },
+      "properties": {
+        "station_id": "C88R",
+        "vlm_mm_yr": -1.31,
+        "subsidence_mm_yr": 1.31,
+        "uncertainty_mm_yr": 1.01,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2339,
+          38.95215
+        ]
+      },
+      "properties": {
+        "station_id": "CBEC",
+        "vlm_mm_yr": -6.79,
+        "subsidence_mm_yr": 6.79,
+        "uncertainty_mm_yr": 0.79,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9581,
+          39.64322
+        ]
+      },
+      "properties": {
+        "station_id": "CECL",
+        "vlm_mm_yr": -5.76,
+        "subsidence_mm_yr": 5.76,
+        "uncertainty_mm_yr": 0.91,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4228,
+          38.38644
+        ]
+      },
+      "properties": {
+        "station_id": "COV1",
+        "vlm_mm_yr": -4.93,
+        "subsidence_mm_yr": 4.93,
+        "uncertainty_mm_yr": 1.58,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0055,
+          36.9239
+        ]
+      },
+      "properties": {
+        "station_id": "CPHY",
+        "vlm_mm_yr": -3.75,
+        "subsidence_mm_yr": 3.75,
+        "uncertainty_mm_yr": 1.25,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6746,
+          39.01711
+        ]
+      },
+      "properties": {
+        "station_id": "CROF",
+        "vlm_mm_yr": -2.44,
+        "subsidence_mm_yr": 2.44,
+        "uncertainty_mm_yr": 1.76,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8595,
+          37.97454
+        ]
+      },
+      "properties": {
+        "station_id": "CRSF",
+        "vlm_mm_yr": -2.16,
+        "subsidence_mm_yr": 2.16,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5408,
+          37.30198
+        ]
+      },
+      "properties": {
+        "station_id": "CTLT",
+        "vlm_mm_yr": -1.35,
+        "subsidence_mm_yr": 1.35,
+        "uncertainty_mm_yr": 0.74,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4391,
+          39.08943
+        ]
+      },
+      "properties": {
+        "station_id": "DNER",
+        "vlm_mm_yr": -1.13,
+        "subsidence_mm_yr": 1.13,
+        "uncertainty_mm_yr": 2.15,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.218,
+          39.04847
+        ]
+      },
+      "properties": {
+        "station_id": "ENSE",
+        "vlm_mm_yr": 1.1,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 1.45,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0773,
+          38.77875
+        ]
+      },
+      "properties": {
+        "station_id": "EU05",
+        "vlm_mm_yr": -4.99,
+        "subsidence_mm_yr": 4.99,
+        "uncertainty_mm_yr": 0.84,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9135,
+          36.68332
+        ]
+      },
+      "properties": {
+        "station_id": "FRNK",
+        "vlm_mm_yr": -1.04,
+        "subsidence_mm_yr": 1.04,
+        "uncertainty_mm_yr": 1.82,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4035,
+          37.21601
+        ]
+      },
+      "properties": {
+        "station_id": "GDWN",
+        "vlm_mm_yr": 2.33,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 1.74,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8275,
+          39.02095
+        ]
+      },
+      "properties": {
+        "station_id": "GVRP",
+        "vlm_mm_yr": -1.25,
+        "subsidence_mm_yr": 1.25,
+        "uncertainty_mm_yr": 0.11,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3369,
+          37.02031
+        ]
+      },
+      "properties": {
+        "station_id": "HMT1",
+        "vlm_mm_yr": -7.19,
+        "subsidence_mm_yr": 7.19,
+        "uncertainty_mm_yr": 0.86,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3999,
+          37.08334
+        ]
+      },
+      "properties": {
+        "station_id": "HMT2",
+        "vlm_mm_yr": -4.53,
+        "subsidence_mm_yr": 4.53,
+        "uncertainty_mm_yr": 1.54,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4557,
+          38.26325
+        ]
+      },
+      "properties": {
+        "station_id": "LEX1",
+        "vlm_mm_yr": -1.41,
+        "subsidence_mm_yr": 1.41,
+        "uncertainty_mm_yr": 1.6,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2261,
+          38.42997
+        ]
+      },
+      "properties": {
+        "station_id": "MSTP",
+        "vlm_mm_yr": -3.25,
+        "subsidence_mm_yr": 3.25,
+        "uncertainty_mm_yr": 5.34,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1778,
+          38.13806
+        ]
+      },
+      "properties": {
+        "station_id": "N141",
+        "vlm_mm_yr": -2.29,
+        "subsidence_mm_yr": 2.29,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4211,
+          36.89364
+        ]
+      },
+      "properties": {
+        "station_id": "NANS",
+        "vlm_mm_yr": -1.74,
+        "subsidence_mm_yr": 1.74,
+        "uncertainty_mm_yr": 1.16,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.867,
+          37.62583
+        ]
+      },
+      "properties": {
+        "station_id": "OLIG",
+        "vlm_mm_yr": -3.16,
+        "subsidence_mm_yr": 3.16,
+        "uncertainty_mm_yr": 2.82,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3836,
+          38.75708
+        ]
+      },
+      "properties": {
+        "station_id": "PIP1",
+        "vlm_mm_yr": -3.44,
+        "subsidence_mm_yr": 3.44,
+        "uncertainty_mm_yr": 0.76,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2038,
+          38.45109
+        ]
+      },
+      "properties": {
+        "station_id": "PTNK",
+        "vlm_mm_yr": -2.13,
+        "subsidence_mm_yr": 2.13,
+        "uncertainty_mm_yr": 4.15,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0466,
+          36.61632
+        ]
+      },
+      "properties": {
+        "station_id": "PUNG",
+        "vlm_mm_yr": -3.43,
+        "subsidence_mm_yr": 3.43,
+        "uncertainty_mm_yr": 1.33,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.82,
+          38.77435
+        ]
+      },
+      "properties": {
+        "station_id": "ROS1",
+        "vlm_mm_yr": 1.63,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 5.18,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.509,
+          38.33878
+        ]
+      },
+      "properties": {
+        "station_id": "SBYF",
+        "vlm_mm_yr": -5.54,
+        "subsidence_mm_yr": 5.54,
+        "uncertainty_mm_yr": 0.63,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.98,
+          37.54618
+        ]
+      },
+      "properties": {
+        "station_id": "STDL",
+        "vlm_mm_yr": -1.53,
+        "subsidence_mm_yr": 1.53,
+        "uncertainty_mm_yr": 1.45,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8887,
+          37.56967
+        ]
+      },
+      "properties": {
+        "station_id": "SWTL",
+        "vlm_mm_yr": 0.2,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.84,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7124,
+          37.41412
+        ]
+      },
+      "properties": {
+        "station_id": "TASK",
+        "vlm_mm_yr": -4.01,
+        "subsidence_mm_yr": 4.01,
+        "uncertainty_mm_yr": 1.26,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0911,
+          37.79342
+        ]
+      },
+      "properties": {
+        "station_id": "UMAT",
+        "vlm_mm_yr": -0.81,
+        "subsidence_mm_yr": 0.81,
+        "uncertainty_mm_yr": 1.07,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1385,
+          37.64513
+        ]
+      },
+      "properties": {
+        "station_id": "UTDL",
+        "vlm_mm_yr": -4.2,
+        "subsidence_mm_yr": 4.2,
+        "uncertainty_mm_yr": 2.08,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9332,
+          37.29505
+        ]
+      },
+      "properties": {
+        "station_id": "VCR1",
+        "vlm_mm_yr": -4.61,
+        "subsidence_mm_yr": 4.61,
+        "uncertainty_mm_yr": 0.99,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9399,
+          38.59907
+        ]
+      },
+      "properties": {
+        "station_id": "WAL1",
+        "vlm_mm_yr": -2.76,
+        "subsidence_mm_yr": 2.76,
+        "uncertainty_mm_yr": 1.86,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0235,
+          37.72739
+        ]
+      },
+      "properties": {
+        "station_id": "WKTN",
+        "vlm_mm_yr": 2.3,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 1.63,
+        "station_type": "Campaign",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4237,
+          37.37954
+        ]
+      },
+      "properties": {
+        "station_id": "WRRR",
+        "vlm_mm_yr": -0.25,
+        "subsidence_mm_yr": 0.25,
+        "uncertainty_mm_yr": 0.99,
+        "station_type": "Campaign",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0899,
+          39.99686
+        ]
+      },
+      "properties": {
+        "station_id": "AAM1",
+        "vlm_mm_yr": -1.32,
+        "subsidence_mm_yr": 1.32,
+        "uncertainty_mm_yr": 0.56,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5036,
+          39.32187
+        ]
+      },
+      "properties": {
+        "station_id": "AID1",
+        "vlm_mm_yr": -2.1,
+        "subsidence_mm_yr": 2.1,
+        "uncertainty_mm_yr": 0.56,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6467,
+          39.64391
+        ]
+      },
+      "properties": {
+        "station_id": "BAST",
+        "vlm_mm_yr": -2.08,
+        "subsidence_mm_yr": 2.08,
+        "uncertainty_mm_yr": 0.77,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.382,
+          38.85887
+        ]
+      },
+      "properties": {
+        "station_id": "BCC1",
+        "vlm_mm_yr": -0.05,
+        "subsidence_mm_yr": 0.05,
+        "uncertainty_mm_yr": 0.82,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.837,
+          39.86026
+        ]
+      },
+      "properties": {
+        "station_id": "CCRA",
+        "vlm_mm_yr": -2.68,
+        "subsidence_mm_yr": 2.68,
+        "uncertainty_mm_yr": 0.4,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9079,
+          39.00573
+        ]
+      },
+      "properties": {
+        "station_id": "CMAP",
+        "vlm_mm_yr": -4.24,
+        "subsidence_mm_yr": 4.24,
+        "uncertainty_mm_yr": 0.46,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0921,
+          38.56938
+        ]
+      },
+      "properties": {
+        "station_id": "CMB1",
+        "vlm_mm_yr": -2.54,
+        "subsidence_mm_yr": 2.54,
+        "uncertainty_mm_yr": 1.26,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0979,
+          38.94607
+        ]
+      },
+      "properties": {
+        "station_id": "DCDC",
+        "vlm_mm_yr": -0.05,
+        "subsidence_mm_yr": 0.05,
+        "uncertainty_mm_yr": 0.29,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3774,
+          38.66453
+        ]
+      },
+      "properties": {
+        "station_id": "DED2",
+        "vlm_mm_yr": -2.33,
+        "subsidence_mm_yr": 2.33,
+        "uncertainty_mm_yr": 0.59,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0615,
+          38.60717
+        ]
+      },
+      "properties": {
+        "station_id": "DEDB",
+        "vlm_mm_yr": -6.83,
+        "subsidence_mm_yr": 6.83,
+        "uncertainty_mm_yr": 0.51,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5388,
+          39.18675
+        ]
+      },
+      "properties": {
+        "station_id": "DEDO",
+        "vlm_mm_yr": -1.31,
+        "subsidence_mm_yr": 1.31,
+        "uncertainty_mm_yr": 0.27,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5202,
+          39.76034
+        ]
+      },
+      "properties": {
+        "station_id": "DEED",
+        "vlm_mm_yr": -1.76,
+        "subsidence_mm_yr": 1.76,
+        "uncertainty_mm_yr": 0.52,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6296,
+          38.91751
+        ]
+      },
+      "properties": {
+        "station_id": "DEHA",
+        "vlm_mm_yr": -2.89,
+        "subsidence_mm_yr": 2.89,
+        "uncertainty_mm_yr": 0.82,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.167,
+          38.79145
+        ]
+      },
+      "properties": {
+        "station_id": "DELW",
+        "vlm_mm_yr": -1.12,
+        "subsidence_mm_yr": 1.12,
+        "uncertainty_mm_yr": 0.37,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2029,
+          38.61028
+        ]
+      },
+      "properties": {
+        "station_id": "DEMI",
+        "vlm_mm_yr": -2.09,
+        "subsidence_mm_yr": 2.09,
+        "uncertainty_mm_yr": 0.34,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.743,
+          39.67675
+        ]
+      },
+      "properties": {
+        "station_id": "DENE",
+        "vlm_mm_yr": -1.33,
+        "subsidence_mm_yr": 1.33,
+        "uncertainty_mm_yr": 0.43,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6937,
+          38.98801
+        ]
+      },
+      "properties": {
+        "station_id": "DEW1",
+        "vlm_mm_yr": -2.45,
+        "subsidence_mm_yr": 2.45,
+        "uncertainty_mm_yr": 1.03,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.554,
+          38.78058
+        ]
+      },
+      "properties": {
+        "station_id": "DEW4",
+        "vlm_mm_yr": -1.23,
+        "subsidence_mm_yr": 1.23,
+        "uncertainty_mm_yr": 0.4,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6879,
+          39.61032
+        ]
+      },
+      "properties": {
+        "station_id": "DEW5",
+        "vlm_mm_yr": -4.29,
+        "subsidence_mm_yr": 4.29,
+        "uncertainty_mm_yr": 0.76,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5989,
+          38.80224
+        ]
+      },
+      "properties": {
+        "station_id": "DEW6",
+        "vlm_mm_yr": -0.44,
+        "subsidence_mm_yr": 0.44,
+        "uncertainty_mm_yr": 0.22,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.494,
+          38.25598
+        ]
+      },
+      "properties": {
+        "station_id": "DEW7",
+        "vlm_mm_yr": -0.69,
+        "subsidence_mm_yr": 0.69,
+        "uncertainty_mm_yr": 0.39,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4688,
+          37.74374
+        ]
+      },
+      "properties": {
+        "station_id": "DP03",
+        "vlm_mm_yr": -0.17,
+        "subsidence_mm_yr": 0.17,
+        "uncertainty_mm_yr": 0.47,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6302,
+          37.51377
+        ]
+      },
+      "properties": {
+        "station_id": "DP04",
+        "vlm_mm_yr": -2.63,
+        "subsidence_mm_yr": 2.63,
+        "uncertainty_mm_yr": 0.45,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5282,
+          37.50784
+        ]
+      },
+      "properties": {
+        "station_id": "DP06",
+        "vlm_mm_yr": -0.7,
+        "subsidence_mm_yr": 0.7,
+        "uncertainty_mm_yr": 0.48,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2056,
+          37.32618
+        ]
+      },
+      "properties": {
+        "station_id": "DP07",
+        "vlm_mm_yr": 0.23,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.55,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0788,
+          38.77493
+        ]
+      },
+      "properties": {
+        "station_id": "EAS1",
+        "vlm_mm_yr": -4.99,
+        "subsidence_mm_yr": 4.99,
+        "uncertainty_mm_yr": 0.84,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.027,
+          39.19595
+        ]
+      },
+      "properties": {
+        "station_id": "ESPT",
+        "vlm_mm_yr": 0.42,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 1.15,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9886,
+          38.1185
+        ]
+      },
+      "properties": {
+        "station_id": "ETF1",
+        "vlm_mm_yr": -3.65,
+        "subsidence_mm_yr": 3.65,
+        "uncertainty_mm_yr": 0.61,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.267,
+          39.44241
+        ]
+      },
+      "properties": {
+        "station_id": "FE01",
+        "vlm_mm_yr": 1.18,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.61,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2105,
+          39.87603
+        ]
+      },
+      "properties": {
+        "station_id": "FTML",
+        "vlm_mm_yr": 0.55,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.41,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9788,
+          38.52748
+        ]
+      },
+      "properties": {
+        "station_id": "GB01",
+        "vlm_mm_yr": -2.26,
+        "subsidence_mm_yr": 2.26,
+        "uncertainty_mm_yr": 0.48,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6576,
+          38.37446
+        ]
+      },
+      "properties": {
+        "station_id": "HB10",
+        "vlm_mm_yr": -3.38,
+        "subsidence_mm_yr": 3.38,
+        "uncertainty_mm_yr": 0.43,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5994,
+          38.29407
+        ]
+      },
+      "properties": {
+        "station_id": "HB13",
+        "vlm_mm_yr": -1.8,
+        "subsidence_mm_yr": 1.8,
+        "uncertainty_mm_yr": 0.36,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5685,
+          36.96204
+        ]
+      },
+      "properties": {
+        "station_id": "HB14",
+        "vlm_mm_yr": -0.91,
+        "subsidence_mm_yr": 0.91,
+        "uncertainty_mm_yr": 0.36,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9794,
+          37.19923
+        ]
+      },
+      "properties": {
+        "station_id": "HB15",
+        "vlm_mm_yr": -1.68,
+        "subsidence_mm_yr": 1.68,
+        "uncertainty_mm_yr": 0.32,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1713,
+          39.36808
+        ]
+      },
+      "properties": {
+        "station_id": "HB16",
+        "vlm_mm_yr": -1.88,
+        "subsidence_mm_yr": 1.88,
+        "uncertainty_mm_yr": 0.33,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7469,
+          38.60631
+        ]
+      },
+      "properties": {
+        "station_id": "HB4B",
+        "vlm_mm_yr": -1.12,
+        "subsidence_mm_yr": 1.12,
+        "uncertainty_mm_yr": 0.31,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5773,
+          38.07974
+        ]
+      },
+      "properties": {
+        "station_id": "HB5B",
+        "vlm_mm_yr": -2.11,
+        "subsidence_mm_yr": 2.11,
+        "uncertainty_mm_yr": 0.41,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9702,
+          39.20291
+        ]
+      },
+      "properties": {
+        "station_id": "HOB7",
+        "vlm_mm_yr": -1.78,
+        "subsidence_mm_yr": 1.78,
+        "uncertainty_mm_yr": 0.33,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3741,
+          37.77453
+        ]
+      },
+      "properties": {
+        "station_id": "HOB9",
+        "vlm_mm_yr": -2.75,
+        "subsidence_mm_yr": 2.75,
+        "uncertainty_mm_yr": 0.42,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6511,
+          39.48978
+        ]
+      },
+      "properties": {
+        "station_id": "JMT2",
+        "vlm_mm_yr": -1.22,
+        "subsidence_mm_yr": 1.22,
+        "uncertainty_mm_yr": 0.8,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9928,
+          36.97642
+        ]
+      },
+      "properties": {
+        "station_id": "JRE1",
+        "vlm_mm_yr": -0.62,
+        "subsidence_mm_yr": 0.62,
+        "uncertainty_mm_yr": 0.39,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8809,
+          37.89485
+        ]
+      },
+      "properties": {
+        "station_id": "JRE2",
+        "vlm_mm_yr": -1.59,
+        "subsidence_mm_yr": 1.59,
+        "uncertainty_mm_yr": 0.39,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3282,
+          37.33521
+        ]
+      },
+      "properties": {
+        "station_id": "JRE5",
+        "vlm_mm_yr": -1.24,
+        "subsidence_mm_yr": 1.24,
+        "uncertainty_mm_yr": 0.49,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7019,
+          39.96655
+        ]
+      },
+      "properties": {
+        "station_id": "KCI1",
+        "vlm_mm_yr": -0.46,
+        "subsidence_mm_yr": 0.46,
+        "uncertainty_mm_yr": 0.47,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8976,
+          38.61879
+        ]
+      },
+      "properties": {
+        "station_id": "KP21",
+        "vlm_mm_yr": -6.98,
+        "subsidence_mm_yr": 6.98,
+        "uncertainty_mm_yr": 0.72,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9884,
+          37.16514
+        ]
+      },
+      "properties": {
+        "station_id": "KPVA",
+        "vlm_mm_yr": -3.4,
+        "subsidence_mm_yr": 3.4,
+        "uncertainty_mm_yr": 1.22,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5703,
+          39.27802
+        ]
+      },
+      "properties": {
+        "station_id": "KSOC",
+        "vlm_mm_yr": -4.06,
+        "subsidence_mm_yr": 4.06,
+        "uncertainty_mm_yr": 0.48,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3825,
+          37.09275
+        ]
+      },
+      "properties": {
+        "station_id": "LNG1",
+        "vlm_mm_yr": -3.24,
+        "subsidence_mm_yr": 3.24,
+        "uncertainty_mm_yr": 0.76,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2378,
+          36.76402
+        ]
+      },
+      "properties": {
+        "station_id": "LOY2",
+        "vlm_mm_yr": -1.05,
+        "subsidence_mm_yr": 1.05,
+        "uncertainty_mm_yr": 0.46,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4526,
+          38.28298
+        ]
+      },
+      "properties": {
+        "station_id": "LOY8",
+        "vlm_mm_yr": -0.22,
+        "subsidence_mm_yr": 0.22,
+        "uncertainty_mm_yr": 0.35,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5222,
+          38.97447
+        ]
+      },
+      "properties": {
+        "station_id": "LOYF",
+        "vlm_mm_yr": -1.3,
+        "subsidence_mm_yr": 1.3,
+        "uncertainty_mm_yr": 0.27,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3476,
+          38.05018
+        ]
+      },
+      "properties": {
+        "station_id": "LOYO",
+        "vlm_mm_yr": -0.86,
+        "subsidence_mm_yr": 0.86,
+        "uncertainty_mm_yr": 0.41,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7142,
+          39.63406
+        ]
+      },
+      "properties": {
+        "station_id": "LOYQ",
+        "vlm_mm_yr": -0.18,
+        "subsidence_mm_yr": 0.18,
+        "uncertainty_mm_yr": 0.32,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9875,
+          39.5691
+        ]
+      },
+      "properties": {
+        "station_id": "LOYR",
+        "vlm_mm_yr": -0.87,
+        "subsidence_mm_yr": 0.87,
+        "uncertainty_mm_yr": 0.82,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.848,
+          37.52806
+        ]
+      },
+      "properties": {
+        "station_id": "LOYW",
+        "vlm_mm_yr": -2.3,
+        "subsidence_mm_yr": 2.3,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6955,
+          37.27641
+        ]
+      },
+      "properties": {
+        "station_id": "LOYX",
+        "vlm_mm_yr": -1.53,
+        "subsidence_mm_yr": 1.53,
+        "uncertainty_mm_yr": 0.68,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5736,
+          36.8636
+        ]
+      },
+      "properties": {
+        "station_id": "LOYZ",
+        "vlm_mm_yr": -1.86,
+        "subsidence_mm_yr": 1.86,
+        "uncertainty_mm_yr": 0.38,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4111,
+          37.26331
+        ]
+      },
+      "properties": {
+        "station_id": "LS02",
+        "vlm_mm_yr": -0.26,
+        "subsidence_mm_yr": 0.26,
+        "uncertainty_mm_yr": 0.35,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9595,
+          36.78874
+        ]
+      },
+      "properties": {
+        "station_id": "LS03",
+        "vlm_mm_yr": -2.09,
+        "subsidence_mm_yr": 2.09,
+        "uncertainty_mm_yr": 0.29,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3405,
+          38.21944
+        ]
+      },
+      "properties": {
+        "station_id": "LS09",
+        "vlm_mm_yr": -2.34,
+        "subsidence_mm_yr": 2.34,
+        "uncertainty_mm_yr": 0.31,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6361,
+          39.14818
+        ]
+      },
+      "properties": {
+        "station_id": "MAS6",
+        "vlm_mm_yr": -4.06,
+        "subsidence_mm_yr": 4.06,
+        "uncertainty_mm_yr": 0.46,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1889,
+          38.13906
+        ]
+      },
+      "properties": {
+        "station_id": "MDAI",
+        "vlm_mm_yr": -2.29,
+        "subsidence_mm_yr": 2.29,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7904,
+          39.13161
+        ]
+      },
+      "properties": {
+        "station_id": "MDAN",
+        "vlm_mm_yr": -0.61,
+        "subsidence_mm_yr": 0.61,
+        "uncertainty_mm_yr": 0.75,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3328,
+          39.53849
+        ]
+      },
+      "properties": {
+        "station_id": "MDBR",
+        "vlm_mm_yr": -0.28,
+        "subsidence_mm_yr": 0.28,
+        "uncertainty_mm_yr": 0.41,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8572,
+          37.98182
+        ]
+      },
+      "properties": {
+        "station_id": "MDCF",
+        "vlm_mm_yr": -2.16,
+        "subsidence_mm_yr": 2.16,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8098,
+          39.52744
+        ]
+      },
+      "properties": {
+        "station_id": "MDCH",
+        "vlm_mm_yr": -2.68,
+        "subsidence_mm_yr": 2.68,
+        "uncertainty_mm_yr": 0.57,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0496,
+          39.22924
+        ]
+      },
+      "properties": {
+        "station_id": "MDCT",
+        "vlm_mm_yr": -1.36,
+        "subsidence_mm_yr": 1.36,
+        "uncertainty_mm_yr": 0.45,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.196,
+          39.31832
+        ]
+      },
+      "properties": {
+        "station_id": "MDDM",
+        "vlm_mm_yr": -0.33,
+        "subsidence_mm_yr": 0.33,
+        "uncertainty_mm_yr": 0.34,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5021,
+          39.27032
+        ]
+      },
+      "properties": {
+        "station_id": "MDDU",
+        "vlm_mm_yr": 0.16,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.45,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7845,
+          38.53233
+        ]
+      },
+      "properties": {
+        "station_id": "MDHG",
+        "vlm_mm_yr": -1.06,
+        "subsidence_mm_yr": 1.06,
+        "uncertainty_mm_yr": 0.31,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6328,
+          38.3106
+        ]
+      },
+      "properties": {
+        "station_id": "MDLT",
+        "vlm_mm_yr": -2.61,
+        "subsidence_mm_yr": 2.61,
+        "uncertainty_mm_yr": 0.6,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9869,
+          38.55823
+        ]
+      },
+      "properties": {
+        "station_id": "MDNM",
+        "vlm_mm_yr": -2.32,
+        "subsidence_mm_yr": 2.32,
+        "uncertainty_mm_yr": 0.37,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0879,
+          38.32635
+        ]
+      },
+      "properties": {
+        "station_id": "MDOC",
+        "vlm_mm_yr": -3.11,
+        "subsidence_mm_yr": 3.11,
+        "uncertainty_mm_yr": 0.4,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5237,
+          38.37118
+        ]
+      },
+      "properties": {
+        "station_id": "MDSA",
+        "vlm_mm_yr": -2.59,
+        "subsidence_mm_yr": 2.59,
+        "uncertainty_mm_yr": 0.29,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6517,
+          39.52565
+        ]
+      },
+      "properties": {
+        "station_id": "MDSK",
+        "vlm_mm_yr": -0.15,
+        "subsidence_mm_yr": 0.15,
+        "uncertainty_mm_yr": 0.35,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7519,
+          38.81687
+        ]
+      },
+      "properties": {
+        "station_id": "MDUM",
+        "vlm_mm_yr": -1.16,
+        "subsidence_mm_yr": 1.16,
+        "uncertainty_mm_yr": 0.39,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0366,
+          38.3197
+        ]
+      },
+      "properties": {
+        "station_id": "N002",
+        "vlm_mm_yr": -3.06,
+        "subsidence_mm_yr": 3.06,
+        "uncertainty_mm_yr": 0.84,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6461,
+          36.50386
+        ]
+      },
+      "properties": {
+        "station_id": "NCRK",
+        "vlm_mm_yr": -0.53,
+        "subsidence_mm_yr": 0.53,
+        "uncertainty_mm_yr": 0.35,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5172,
+          39.38778
+        ]
+      },
+      "properties": {
+        "station_id": "NJAC",
+        "vlm_mm_yr": -2.53,
+        "subsidence_mm_yr": 2.53,
+        "uncertainty_mm_yr": 0.42,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2059,
+          39.42271
+        ]
+      },
+      "properties": {
+        "station_id": "NJBN",
+        "vlm_mm_yr": -1.25,
+        "subsidence_mm_yr": 1.25,
+        "uncertainty_mm_yr": 0.31,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8029,
+          39.10068
+        ]
+      },
+      "properties": {
+        "station_id": "NJCM",
+        "vlm_mm_yr": -1.72,
+        "subsidence_mm_yr": 1.72,
+        "uncertainty_mm_yr": 0.44,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1198,
+          39.78134
+        ]
+      },
+      "properties": {
+        "station_id": "NJGC",
+        "vlm_mm_yr": -2.25,
+        "subsidence_mm_yr": 2.25,
+        "uncertainty_mm_yr": 0.54,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8039,
+          39.63383
+        ]
+      },
+      "properties": {
+        "station_id": "NJHM",
+        "vlm_mm_yr": -0.86,
+        "subsidence_mm_yr": 0.86,
+        "uncertainty_mm_yr": 0.38,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.072,
+          39.37253
+        ]
+      },
+      "properties": {
+        "station_id": "NJMV",
+        "vlm_mm_yr": -1.02,
+        "subsidence_mm_yr": 1.02,
+        "uncertainty_mm_yr": 0.54,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4518,
+          39.75605
+        ]
+      },
+      "properties": {
+        "station_id": "NJPT",
+        "vlm_mm_yr": -1.95,
+        "subsidence_mm_yr": 1.95,
+        "uncertainty_mm_yr": 1.09,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.7453,
+          39.88852
+        ]
+      },
+      "properties": {
+        "station_id": "NJRL",
+        "vlm_mm_yr": -2.79,
+        "subsidence_mm_yr": 2.79,
+        "uncertainty_mm_yr": 0.42,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9497,
+          39.93641
+        ]
+      },
+      "properties": {
+        "station_id": "NJTW",
+        "vlm_mm_yr": -2.23,
+        "subsidence_mm_yr": 2.23,
+        "uncertainty_mm_yr": 0.5,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2333,
+          39.861
+        ]
+      },
+      "properties": {
+        "station_id": "PAAC",
+        "vlm_mm_yr": -0.67,
+        "subsidence_mm_yr": 0.67,
+        "uncertainty_mm_yr": 0.44,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6593,
+          39.93509
+        ]
+      },
+      "properties": {
+        "station_id": "PACB",
+        "vlm_mm_yr": -0.27,
+        "subsidence_mm_yr": 0.27,
+        "uncertainty_mm_yr": 0.3,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6507,
+          39.93415
+        ]
+      },
+      "properties": {
+        "station_id": "PACH",
+        "vlm_mm_yr": -0.27,
+        "subsidence_mm_yr": 0.27,
+        "uncertainty_mm_yr": 0.3,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8628,
+          39.98006
+        ]
+      },
+      "properties": {
+        "station_id": "PACO",
+        "vlm_mm_yr": -0.56,
+        "subsidence_mm_yr": 0.56,
+        "uncertainty_mm_yr": 0.33,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6698,
+          39.94707
+        ]
+      },
+      "properties": {
+        "station_id": "PAFC",
+        "vlm_mm_yr": -1.02,
+        "subsidence_mm_yr": 1.02,
+        "uncertainty_mm_yr": 0.71,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9788,
+          39.96248
+        ]
+      },
+      "properties": {
+        "station_id": "PAFM",
+        "vlm_mm_yr": -0.8,
+        "subsidence_mm_yr": 0.8,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2321,
+          39.83079
+        ]
+      },
+      "properties": {
+        "station_id": "PAGB",
+        "vlm_mm_yr": -0.8,
+        "subsidence_mm_yr": 0.8,
+        "uncertainty_mm_yr": 0.3,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3502,
+          39.99926
+        ]
+      },
+      "properties": {
+        "station_id": "PAML",
+        "vlm_mm_yr": -0.44,
+        "subsidence_mm_yr": 0.44,
+        "uncertainty_mm_yr": 0.3,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.18,
+          39.76946
+        ]
+      },
+      "properties": {
+        "station_id": "PAWK",
+        "vlm_mm_yr": -0.78,
+        "subsidence_mm_yr": 0.78,
+        "uncertainty_mm_yr": 0.36,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7305,
+          39.96174
+        ]
+      },
+      "properties": {
+        "station_id": "SDC1",
+        "vlm_mm_yr": 0.25,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.4,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3287,
+          36.94265
+        ]
+      },
+      "properties": {
+        "station_id": "SPVA",
+        "vlm_mm_yr": -1.84,
+        "subsidence_mm_yr": 1.84,
+        "uncertainty_mm_yr": 1.1,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6394,
+          39.53654
+        ]
+      },
+      "properties": {
+        "station_id": "TWEH",
+        "vlm_mm_yr": -0.75,
+        "subsidence_mm_yr": 0.75,
+        "uncertainty_mm_yr": 0.63,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0878,
+          39.54608
+        ]
+      },
+      "properties": {
+        "station_id": "TWHG",
+        "vlm_mm_yr": -0.88,
+        "subsidence_mm_yr": 0.88,
+        "uncertainty_mm_yr": 0.35,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4115,
+          39.54537
+        ]
+      },
+      "properties": {
+        "station_id": "TWQ_",
+        "vlm_mm_yr": -1.18,
+        "subsidence_mm_yr": 1.18,
+        "uncertainty_mm_yr": 0.76,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8775,
+          39.01565
+        ]
+      },
+      "properties": {
+        "station_id": "TWRG",
+        "vlm_mm_yr": -2.27,
+        "subsidence_mm_yr": 2.27,
+        "uncertainty_mm_yr": 0.54,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7115,
+          39.25678
+        ]
+      },
+      "properties": {
+        "station_id": "UMBC",
+        "vlm_mm_yr": -0.66,
+        "subsidence_mm_yr": 0.66,
+        "uncertainty_mm_yr": 0.37,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4471,
+          37.70089
+        ]
+      },
+      "properties": {
+        "station_id": "VAAD",
+        "vlm_mm_yr": -0.31,
+        "subsidence_mm_yr": 0.31,
+        "uncertainty_mm_yr": 0.37,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4622,
+          39.06024
+        ]
+      },
+      "properties": {
+        "station_id": "VAAH",
+        "vlm_mm_yr": 0.01,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0229,
+          37.26665
+        ]
+      },
+      "properties": {
+        "station_id": "VACC",
+        "vlm_mm_yr": -1.25,
+        "subsidence_mm_yr": 1.25,
+        "uncertainty_mm_yr": 0.48,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7911,
+          36.81651
+        ]
+      },
+      "properties": {
+        "station_id": "VADO",
+        "vlm_mm_yr": -0.49,
+        "subsidence_mm_yr": 0.49,
+        "uncertainty_mm_yr": 0.33,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6013,
+          38.79577
+        ]
+      },
+      "properties": {
+        "station_id": "VAGV",
+        "vlm_mm_yr": -0.44,
+        "subsidence_mm_yr": 0.44,
+        "uncertainty_mm_yr": 0.22,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3808,
+          37.711
+        ]
+      },
+      "properties": {
+        "station_id": "VAKI",
+        "vlm_mm_yr": -2.29,
+        "subsidence_mm_yr": 2.29,
+        "uncertainty_mm_yr": 0.31,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9665,
+          38.01575
+        ]
+      },
+      "properties": {
+        "station_id": "VALO",
+        "vlm_mm_yr": -0.74,
+        "subsidence_mm_yr": 0.74,
+        "uncertainty_mm_yr": 0.34,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9368,
+          37.6627
+        ]
+      },
+      "properties": {
+        "station_id": "VAPW",
+        "vlm_mm_yr": -0.82,
+        "subsidence_mm_yr": 0.82,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8811,
+          37.89492
+        ]
+      },
+      "properties": {
+        "station_id": "VATA",
+        "vlm_mm_yr": -1.59,
+        "subsidence_mm_yr": 1.59,
+        "uncertainty_mm_yr": 0.39,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9924,
+          36.97625
+        ]
+      },
+      "properties": {
+        "station_id": "VAWK",
+        "vlm_mm_yr": -0.62,
+        "subsidence_mm_yr": 0.62,
+        "uncertainty_mm_yr": 0.39,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2616,
+          36.82516
+        ]
+      },
+      "properties": {
+        "station_id": "VAYL",
+        "vlm_mm_yr": -1.37,
+        "subsidence_mm_yr": 1.37,
+        "uncertainty_mm_yr": 0.28,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6858,
+          37.6077
+        ]
+      },
+      "properties": {
+        "station_id": "WAVA",
+        "vlm_mm_yr": -4.06,
+        "subsidence_mm_yr": 4.06,
+        "uncertainty_mm_yr": 0.83,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2585,
+          36.76661
+        ]
+      },
+      "properties": {
+        "station_id": "WLP2",
+        "vlm_mm_yr": -3.34,
+        "subsidence_mm_yr": 3.34,
+        "uncertainty_mm_yr": 0.64,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9153,
+          39.33692
+        ]
+      },
+      "properties": {
+        "station_id": "WVKE",
+        "vlm_mm_yr": -0.57,
+        "subsidence_mm_yr": 0.57,
+        "uncertainty_mm_yr": 0.75,
+        "station_type": "Continuous",
+        "significant": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7402,
+          39.98703
+        ]
+      },
+      "properties": {
+        "station_id": "YORK",
+        "vlm_mm_yr": 0.51,
+        "subsidence_mm_yr": 0.0,
+        "uncertainty_mm_yr": 0.41,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4788,
+          37.22648
+        ]
+      },
+      "properties": {
+        "station_id": "YRVA",
+        "vlm_mm_yr": -1.3,
+        "subsidence_mm_yr": 1.3,
+        "uncertainty_mm_yr": 0.62,
+        "station_type": "Continuous",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8271,
+          39.02118
+        ]
+      },
+      "properties": {
+        "station_id": "GODN",
+        "vlm_mm_yr": -1.23,
+        "subsidence_mm_yr": 1.23,
+        "uncertainty_mm_yr": 0.11,
+        "station_type": "Reference",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8273,
+          39.02052
+        ]
+      },
+      "properties": {
+        "station_id": "GODS",
+        "vlm_mm_yr": -1.22,
+        "subsidence_mm_yr": 1.22,
+        "uncertainty_mm_yr": 0.11,
+        "station_type": "Reference",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.1304,
+          38.58882
+        ]
+      },
+      "properties": {
+        "station_id": "HNPT",
+        "vlm_mm_yr": -1.45,
+        "subsidence_mm_yr": 1.45,
+        "uncertainty_mm_yr": 0.21,
+        "station_type": "Reference",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3707,
+          38.4991
+        ]
+      },
+      "properties": {
+        "station_id": "MRC1",
+        "vlm_mm_yr": -0.81,
+        "subsidence_mm_yr": 0.81,
+        "uncertainty_mm_yr": 0.16,
+        "station_type": "Reference",
+        "significant": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0663,
+          38.92057
+        ]
+      },
+      "properties": {
+        "station_id": "USN8",
+        "vlm_mm_yr": -0.64,
+        "subsidence_mm_yr": 0.64,
+        "uncertainty_mm_yr": 0.15,
+        "station_type": "Reference",
+        "significant": true
+      }
+    }
+  ]
+}

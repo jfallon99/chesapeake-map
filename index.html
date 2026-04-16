@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chesapeake Bay: Sinking Land &amp; Toxic Sites</title>
+
+  <!-- Leaflet core -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+  <!-- Leaflet MarkerCluster (for TRI density) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
+
+  <!-- GeoRaster (render kriging GeoTIFF directly in Leaflet) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.0/proj4.js"></script>
+  <script src="https://unpkg.com/georaster@1.6.0/dist/georaster.browser.bundle.min.js"></script>
+  <script src="https://unpkg.com/georaster-layer-for-leaflet@3.10.0/dist/georaster-layer-for-leaflet.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Map container -->
+  <div id="map"></div>
+
+  <!-- Header overlay -->
+  <div id="header">
+    <div id="header-title">SINKING GROUND, TOXIC SITES</div>
+    <div id="header-subtitle">Chesapeake Bay — land subsidence and hazardous facilities</div>
+  </div>
+
+  <!-- Layer toggle panel -->
+  <div id="layer-control">
+    <div class="layer-control-title">LAYERS</div>
+    <label class="toggle-row">
+      <input type="checkbox" id="toggle-subsidence" checked>
+      <span class="toggle-swatch swatch-subsidence"></span>
+      Subsidence rate
+    </label>
+    <label class="toggle-row">
+      <input type="checkbox" id="toggle-gnss" checked>
+      <span class="toggle-swatch swatch-gnss"></span>
+      GPS stations
+    </label>
+    <label class="toggle-row">
+      <input type="checkbox" id="toggle-npl" checked>
+      <span class="toggle-swatch swatch-npl"></span>
+      Superfund (NPL)
+    </label>
+    <label class="toggle-row">
+      <input type="checkbox" id="toggle-tri" checked>
+      <span class="toggle-swatch swatch-tri"></span>
+      TRI facilities
+    </label>
+  </div>
+
+  <!-- Legend -->
+  <div id="legend">
+    <div class="legend-title">SUBSIDENCE RATE</div>
+    <div class="legend-gradient"></div>
+    <div class="legend-labels">
+      <span>0 mm/yr</span>
+      <span>1.5</span>
+      <span>3+ mm/yr</span>
+    </div>
+    <div class="legend-divider"></div>
+    <div class="legend-title">SITE RISK</div>
+    <div class="legend-item">
+      <svg width="14" height="14"><polygon points="7,1 13,13 1,13" fill="#ff3b30" stroke="#fff" stroke-width="1"/></svg>
+      <span>CRITICAL</span>
+    </div>
+    <div class="legend-item">
+      <svg width="14" height="14"><polygon points="7,1 13,13 1,13" fill="#ff6b35" stroke="#fff" stroke-width="1"/></svg>
+      <span>HIGH</span>
+    </div>
+    <div class="legend-item">
+      <svg width="14" height="14"><polygon points="7,1 13,13 1,13" fill="#ffaa44" stroke="#fff" stroke-width="1"/></svg>
+      <span>MODERATE — NPL Superfund</span>
+    </div>
+    <div class="legend-item">
+      <svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="#ffd166" stroke="#fff" stroke-width="1"/></svg>
+      <span>TRI Facility</span>
+    </div>
+    <div class="legend-note">Triangle = Superfund &nbsp;·&nbsp; Circle = TRI</div>
+  </div>
+
+  <!-- Popup panel (populated by JS) -->
+  <div id="site-panel" class="hidden">
+    <button id="panel-close">✕</button>
+    <div id="panel-type"></div>
+    <div id="panel-name"></div>
+    <div id="panel-body"></div>
+  </div>
+
+  <!-- Methodology note -->
+  <div id="methodology">
+    <strong>Methodology:</strong> Subsidence surface interpolated via ordinary kriging from 175+ GNSS stations
+    (Williams et al. 2026, <em>Scientific Reports</em>). Flood years calculated using IPCC AR6 Intermediate
+    sea level rise scenario + local subsidence rate sampled from kriging surface at each site.
+    Site elevations from USGS 3DEP 1/9 arc-second DEM. NPL data: EPA ECHO. TRI data: EPA TRI 2023.
+    Flood year acceleration = years earlier than FEMA-standard projection absent subsidence correction.
+  </div>
+
+  <script src="js/map.js"></script>
+</body>
+</html>

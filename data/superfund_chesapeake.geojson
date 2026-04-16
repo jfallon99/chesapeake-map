@@ -1,0 +1,935 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.169,
+          39.461
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Aberdeen Proving Ground",
+        "city": "Aberdeen",
+        "state": "MD",
+        "federal_facility": true,
+        "epa_id": "MDD980685626",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980685626",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.611,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.611,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2293,
+        "acceleration_years": 7,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.325,
+          39.466
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Bush Valley Landfill",
+        "city": "Abingdon",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980705986",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980705986",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.566,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.566,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2296,
+        "acceleration_years": 4,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.924,
+          39.031
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Beltsville Agricultural Research Ctr",
+        "city": "Beltsville",
+        "state": "MD",
+        "federal_facility": true,
+        "epa_id": "MDD980706562",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980706562",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.648,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.648,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2292,
+        "acceleration_years": 8,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.658,
+          38.557
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Chalk Point Power Plant",
+        "city": "Aquasco",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD981558568",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD981558568",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 2.054,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.2,
+        "effective_rate_mm_yr": 6.254,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2266,
+        "acceleration_years": 34,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.661,
+          39.285
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Gwynns Falls / Leon Day Park",
+        "city": "Baltimore",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980705564",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980705564",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.581,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.581,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2295,
+        "acceleration_years": 5,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.623,
+          39.286
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Kane & Lombard Street Drums",
+        "city": "Baltimore",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980505608",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980505608",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.592,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.592,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2294,
+        "acceleration_years": 6,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.637,
+          39.473
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "McCormick & Company Inc.",
+        "city": "Hunt Valley",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980503066",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980503066",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.483,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.483,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2300,
+        "acceleration_years": 0,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.809,
+          39.614
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Maryland Sand, Gravel & Stone",
+        "city": "Elkton",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980916064",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980916064",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.655,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.655,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2291,
+        "acceleration_years": 9,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.373,
+          39.362
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Ordnance Products Inc.",
+        "city": "Middle River",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980785619",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980785619",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.612,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.612,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2293,
+        "acceleration_years": 7,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.452,
+          39.22
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Sparrows Point",
+        "city": "Sparrows Point",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980904086",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980904086",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.69,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.69,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2290,
+        "acceleration_years": 10,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.571,
+          38.364
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Southern Maryland Wood Treating",
+        "city": "Hollywood",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980703874",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980703874",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 2.127,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.2,
+        "effective_rate_mm_yr": 6.327,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2263,
+        "acceleration_years": 37,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.759,
+          39.14
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Webster Products Inc.",
+        "city": "Jessup",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980503561",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980503561",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.639,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.639,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2292,
+        "acceleration_years": 8,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.737,
+          39.321
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Woodlawn Landfill",
+        "city": "Baltimore",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980504874",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980504874",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.542,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.542,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2297,
+        "acceleration_years": 3,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.064,
+          39.296
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Mid-Maryland Landfill",
+        "city": "Damascus",
+        "state": "MD",
+        "federal_facility": false,
+        "epa_id": "MDD980916908",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=MDD980916908",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.52,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.52,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2298,
+        "acceleration_years": 2,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.196,
+          38.918
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Avtex Fibers Inc.",
+        "city": "Front Royal",
+        "state": "VA",
+        "federal_facility": false,
+        "epa_id": "VAD000804872",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VAD000804872",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.677,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.2,
+        "effective_rate_mm_yr": 5.877,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2281,
+        "acceleration_years": 19,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.367,
+          37.071
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Chisman Creek",
+        "city": "York County",
+        "state": "VA",
+        "federal_facility": false,
+        "epa_id": "VAD980712925",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VAD980712925",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 2.062,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.5,
+        "effective_rate_mm_yr": 6.562,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2255,
+        "acceleration_years": 45,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.402,
+          37.499
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Defense General Supply Center",
+        "city": "Richmond",
+        "state": "VA",
+        "federal_facility": true,
+        "epa_id": "VA7210020676",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VA7210020676",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.418,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.5,
+        "effective_rate_mm_yr": 5.918,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2279,
+        "acceleration_years": 21,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.371,
+          38.246
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Greenwood Chemical Co.",
+        "city": "Ruckersville",
+        "state": "VA",
+        "federal_facility": false,
+        "epa_id": "VAD003804494",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VAD003804494",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.659,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.5,
+        "effective_rate_mm_yr": 6.159,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2270,
+        "acceleration_years": 30,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.596,
+          36.729
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Hercules 009 Landfill",
+        "city": "Suffolk",
+        "state": "VA",
+        "federal_facility": false,
+        "epa_id": "VAD057878636",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VAD057878636",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.899,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.5,
+        "effective_rate_mm_yr": 6.399,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2260,
+        "acceleration_years": 40,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.36,
+          37.083
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Langley Air Force Base",
+        "city": "Hampton",
+        "state": "VA",
+        "federal_facility": true,
+        "epa_id": "VA5210020573",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VA5210020573",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 2.059,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.5,
+        "effective_rate_mm_yr": 6.559,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2255,
+        "acceleration_years": 45,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.49,
+          37.243
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Naval Weapons Station Yorktown",
+        "city": "Yorktown",
+        "state": "VA",
+        "federal_facility": true,
+        "epa_id": "VA0170024539",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=VA0170024539",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.876,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.5,
+        "effective_rate_mm_yr": 6.376,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2261,
+        "acceleration_years": 39,
+        "risk_tier": "CRITICAL",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.09,
+          38.938
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Spring Valley",
+        "city": "Washington",
+        "state": "DC",
+        "federal_facility": false,
+        "epa_id": "DCD980916908",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DCD980916908",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.633,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.2,
+        "effective_rate_mm_yr": 5.833,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2283,
+        "acceleration_years": 17,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.017,
+          38.821
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Naval Research Laboratory",
+        "city": "Washington",
+        "state": "DC",
+        "federal_facility": true,
+        "epa_id": "DC5170022234",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DC5170022234",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.715,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.2,
+        "effective_rate_mm_yr": 5.915,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2280,
+        "acceleration_years": 20,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.592,
+          39.683
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Army Creek Landfill",
+        "city": "New Castle",
+        "state": "DE",
+        "federal_facility": false,
+        "epa_id": "DED000606004",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED000606004",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.646,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.646,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2292,
+        "acceleration_years": 8,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.591,
+          39.575
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Delaware City PVC Plant",
+        "city": "Delaware City",
+        "state": "DE",
+        "federal_facility": false,
+        "epa_id": "DED980715605",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED980715605",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.658,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.658,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2291,
+        "acceleration_years": 9,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.584,
+          39.64
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Delaware Sand & Gravel Landfill",
+        "city": "New Castle",
+        "state": "DE",
+        "federal_facility": false,
+        "epa_id": "DED980553892",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED980553892",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.649,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.649,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2292,
+        "acceleration_years": 8,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.466,
+          39.129
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Dover Air Force Base",
+        "city": "Dover",
+        "state": "DE",
+        "federal_facility": true,
+        "epa_id": "DED000802611",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED000802611",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.869,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.869,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2282,
+        "acceleration_years": 18,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.699,
+          39.693
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Harvey & Knott Drum Inc.",
+        "city": "Kirkwood",
+        "state": "DE",
+        "federal_facility": false,
+        "epa_id": "DED980703262",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED980703262",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.646,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.646,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2292,
+        "acceleration_years": 8,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.618,
+          39.618
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "New Castle County Landfill",
+        "city": "Bear",
+        "state": "DE",
+        "federal_facility": false,
+        "epa_id": "DED980504146",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED980504146",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.653,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.653,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2291,
+        "acceleration_years": 9,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.655,
+          39.628
+        ]
+      },
+      "properties": {
+        "type": "NPL_Superfund",
+        "name": "Tybouts Corner Landfill",
+        "city": "New Castle",
+        "state": "DE",
+        "federal_facility": false,
+        "epa_id": "DED980706026",
+        "epa_url": "https://www.epa.gov/superfund/site-info?id=DED980706026",
+        "npl_status": "Currently on the Final NPL",
+        "elevation_m": 1.5,
+        "elevation_source": "coastal_default_1.5m",
+        "subsidence_mm_yr": 1.653,
+        "subsidence_source": "kriging_interpolated",
+        "slr_rate_mm_yr": 4.0,
+        "effective_rate_mm_yr": 5.653,
+        "standard_flood_year": 2300,
+        "adjusted_flood_year": 2291,
+        "acceleration_years": 9,
+        "risk_tier": "HIGH",
+        "data_source": "Manually compiled from EPA Region 3 public records and EPA SEMS"
+      }
+    }
+  ]
+}

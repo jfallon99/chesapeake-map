@@ -1,0 +1,391 @@
+/* ============================================================
+   Chesapeake Bay: Sinking Land & Toxic Sites — style.css
+   ============================================================ */
+
+/* ── Reset & base ────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+  overflow: hidden;
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Typography scale ────────────────────────────────────────────────────── */
+:root {
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  --c-bg:       #0d1117;
+  --c-panel:    #161b22;
+  --c-border:   rgba(255,255,255,0.08);
+  --c-text:     #e6edf3;
+  --c-muted:    #8b949e;
+  --c-critical: #ff3b30;
+  --c-high:     #ff6b35;
+  --c-moderate: #ffaa44;
+  --c-tri:      #ffd166;
+  --c-gnss:     #4a9eff;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+#header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 500;
+  pointer-events: none;
+}
+
+#header-title {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #e6edf3;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.9);
+  line-height: 1;
+}
+
+#header-subtitle {
+  font-size: 11px;
+  color: var(--c-muted);
+  letter-spacing: 0.04em;
+  margin-top: 5px;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.9);
+}
+
+/* ── Layer control panel ─────────────────────────────────────────────────── */
+#layer-control {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 500;
+  background: rgba(13, 17, 23, 0.88);
+  border: 1px solid var(--c-border);
+  border-radius: 6px;
+  padding: 12px 14px;
+  backdrop-filter: blur(8px);
+  min-width: 170px;
+}
+
+.layer-control-title {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: var(--c-muted);
+  margin-bottom: 10px;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--c-text);
+  margin-bottom: 7px;
+  user-select: none;
+}
+
+.toggle-row:last-child { margin-bottom: 0; }
+
+.toggle-row input[type="checkbox"] {
+  accent-color: var(--c-gnss);
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+}
+
+.toggle-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.swatch-subsidence { background: linear-gradient(to right, #2166ac, #f7f7f7, #a50026); }
+.swatch-gnss       { background: var(--c-gnss); border-radius: 50%; }
+.swatch-npl        { background: var(--c-high); clip-path: polygon(50% 0%, 100% 100%, 0% 100%); border-radius: 0; }
+.swatch-tri        { background: var(--c-tri); border-radius: 50%; }
+
+/* ── Legend ──────────────────────────────────────────────────────────────── */
+#legend {
+  position: absolute;
+  bottom: 48px;
+  left: 20px;
+  z-index: 500;
+  background: rgba(13, 17, 23, 0.88);
+  border: 1px solid var(--c-border);
+  border-radius: 6px;
+  padding: 12px 14px;
+  backdrop-filter: blur(8px);
+  min-width: 190px;
+}
+
+.legend-title {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: var(--c-muted);
+  margin-bottom: 7px;
+}
+
+.legend-gradient {
+  height: 10px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #2166ac, #f7f7f7 50%, #a50026);
+  margin-bottom: 4px;
+}
+
+.legend-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--c-muted);
+  margin-bottom: 12px;
+}
+
+.legend-divider {
+  height: 1px;
+  background: var(--c-border);
+  margin: 10px 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  color: var(--c-text);
+  margin-bottom: 5px;
+}
+
+.legend-item:last-of-type { margin-bottom: 6px; }
+
+.legend-note {
+  font-size: 10px;
+  color: var(--c-muted);
+  margin-top: 4px;
+}
+
+/* ── Site detail panel ───────────────────────────────────────────────────── */
+#site-panel {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 600;
+  background: var(--c-panel);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: 18px 20px 16px;
+  width: 340px;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+  backdrop-filter: blur(12px);
+  transition: opacity 0.15s ease;
+}
+
+#site-panel.hidden { display: none; }
+
+#panel-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: var(--c-muted);
+  font-size: 14px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 2px 4px;
+}
+
+#panel-close:hover { color: var(--c-text); }
+
+#panel-type {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  margin-bottom: 6px;
+}
+
+#panel-name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 14px;
+  padding-right: 20px;
+}
+
+.panel-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.panel-key {
+  color: var(--c-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.panel-val {
+  color: var(--c-text);
+  text-align: right;
+  font-size: 12px;
+}
+
+.panel-src {
+  color: var(--c-muted);
+  font-size: 10px;
+}
+
+.panel-divider {
+  height: 1px;
+  background: var(--c-border);
+  margin: 10px 0;
+}
+
+/* Flood year box */
+.panel-flood-box {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--c-border);
+  border-radius: 5px;
+  padding: 10px 12px;
+  margin: 10px 0 8px;
+}
+
+.flood-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.flood-label { color: var(--c-muted); }
+
+.flood-year {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.flood-year.standard  { color: var(--c-muted); }
+.flood-year.adjusted  { color: var(--c-critical); }
+
+.flood-accel {
+  font-size: 11px;
+  color: var(--c-critical);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* Risk tier badges */
+.risk-critical { color: var(--c-critical); font-weight: 700; }
+.risk-high      { color: var(--c-high); font-weight: 600; }
+.risk-moderate  { color: var(--c-moderate); }
+
+.panel-epa-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 11px;
+  color: var(--c-gnss);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(74,158,255,0.3);
+}
+
+.panel-epa-link:hover { border-bottom-color: var(--c-gnss); }
+
+/* ── GNSS tooltip ─────────────────────────────────────────────────────────── */
+.gnss-tooltip {
+  background: rgba(13, 17, 23, 0.92);
+  border: 1px solid var(--c-border);
+  border-radius: 4px;
+  color: var(--c-text);
+  font-size: 11px;
+  padding: 5px 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.gnss-tooltip::before { display: none; }
+
+/* ── TRI cluster icon ────────────────────────────────────────────────────── */
+.tri-cluster {
+  background: rgba(255, 209, 102, 0.85);
+  border: 2px solid rgba(255,255,255,0.25);
+  border-radius: 50%;
+  color: #0d1117;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Methodology note ────────────────────────────────────────────────────── */
+#methodology {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 500;
+  background: rgba(13, 17, 23, 0.75);
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-size: 10px;
+  color: var(--c-muted);
+  max-width: 680px;
+  text-align: center;
+  pointer-events: none;
+  line-height: 1.5;
+}
+
+/* ── Leaflet overrides ───────────────────────────────────────────────────── */
+.leaflet-control-zoom a {
+  background: var(--c-panel) !important;
+  border-color: var(--c-border) !important;
+  color: var(--c-text) !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: #21262d !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(13,17,23,0.75) !important;
+  color: var(--c-muted) !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a { color: var(--c-muted) !important; }
+
+/* MarkerCluster overrides */
+.marker-cluster-small,
+.marker-cluster-medium,
+.marker-cluster-large {
+  background: none !important;
+}
+
+.marker-cluster-small div,
+.marker-cluster-medium div,
+.marker-cluster-large div {
+  background: none !important;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────────────── */
+#site-panel::-webkit-scrollbar { width: 5px; }
+#site-panel::-webkit-scrollbar-track { background: transparent; }
+#site-panel::-webkit-scrollbar-thumb { background: var(--c-border); border-radius: 3px; }
